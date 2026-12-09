@@ -1,0 +1,21 @@
+{
+  "name": "SR Creations Business Manager",
+  "short_name": "SR Manager",
+  "description": "Private business manager for SR Creations: clients, PPT orders, invoices, payments and accounts.",
+  "start_url": "/admin",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f7f5f0",
+  "theme_color": "#0d1421",
+  "icons": [
+    { "src": "/static/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/static/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/static/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "New order", "url": "/admin/orders/new" },
+    { "name": "Clients", "url": "/admin/clients" },
+    { "name": "Accounting", "url": "/admin/accounting" }
+  ]
+}

@@ -1,0 +1,16 @@
+node_modules/
+data/
+uploads/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+.env
+.env.*
+!.env.example
+!.env.production.example
+scripts/artifacts/
+*.log
+.DS_Store
+.vercel/

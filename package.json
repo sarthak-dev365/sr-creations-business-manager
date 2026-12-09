@@ -1,0 +1,28 @@
+{
+  "name": "sr-creations-business-manager",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Business management and payment automation app for SR Creations (PPT design studio).",
+  "main": "server.js",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node --no-warnings server.js",
+    "dev": "node --no-warnings --watch server.js",
+    "smoke": "node --no-warnings scripts/smoke.mjs",
+    "start:pg": "SRC_DB=postgres node --no-warnings server.js",
+    "smoke:pg": "node --no-warnings scripts/smoke.mjs",
+    "backup": "node --no-warnings scripts/backup.mjs"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "jpeg-js": "^0.4.4",
+    "jsqr": "^1.4.0",
+    "pdf-lib": "^1.17.1",
+    "pg": "^8.16.3"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.3.11"
+  }
+}
